@@ -1,0 +1,25 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep local Claude instructions private
+CLAUDE.md
+claude.md
